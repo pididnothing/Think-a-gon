@@ -1,18 +1,32 @@
-# React + Vite
+Graph Visualizer with React Three Fiber + Custom GPT
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An interactive 3D graph visualizer built using React Three Fiber, designed to render nodes, edges, and graph structures with smooth animations and intuitive camera control.
+There is also and accompanying custom GPT model trained to generate graph-compatible JSON structures that plug directly into the visualizer — making it easy to create, modify, or explore complex graphs through natural language prompts.  
+[Think-a-gon](https://pididnothing.github.io/Think-a-gon/)  
+[Think-a-gon GPT](https://chatgpt.com/g/g-691eef73e5408191a049ca34c7eb5288-think-a-gon)
 
-Currently, two official plugins are available:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
 
-## React Compiler
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+🚀 Features
+🎨 Interactive 3D Graph Rendering
 
-Note: This will impact Vite dev & build performances.
+Powered by React Three Fiber and drei helpers
 
-## Expanding the ESLint configuration
+Smooth orbit camera controls, zooming, and panning
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Dynamic node positioning and edge drawing
+
+Customizable node colors, sizes, and labels
+
+Supports tree, chain, and general graph structures
+
+🤖 Custom GPT Integration
+
+A specialized GPT that:
+
+Understands graph semantics
+
+Generates JSON in the exact format expected by the renderer
+
+Can create graphs (trees, chains, random graphs, etc.) from plain English
